@@ -1,2 +1,6 @@
-# Pit-Stop-Store
-Este desarrollo es una marca de venta de productos en línea de mercancía de la Formula 1, como gorras, playeras y accesorios, para aficionados que quieran llevar la pasión de las carreras en su día a día.
+# Desarrollo web Pit-Stop-Store
+# Odalyss Mayte Gonzalez
+
+Este desarrollo web contiene el html, css, js y las imágenes que corresponde a la tienda online de la Fórmula 1 que son productos de gorras, playeras y accesorios.
+
+Los códigos son desarrollados por el autor, en caso de utilizarse se debe realizar un fork y citar al autor.
