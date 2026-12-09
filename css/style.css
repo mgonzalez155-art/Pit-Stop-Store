@@ -27,7 +27,7 @@ html {
     --blanco-humo: #F5F5F5;
     --gris-oscuro: #343A40;
     --plateado: #BFC3C8;
-    --azul-racing: ##172B4D;
+    --azul-racing: #172B4D;
     
     --color-background: var(--azul-racing);
     --color-text: var(--blanco-humo);
@@ -39,8 +39,8 @@ body {
   min-width: 320px;
   background-color: #172B4D;
   color: #F5F5F5;
-  font-family: "Oswald", sans-serif;
-  -webkit-font-smothing: antialiased;
+  font-family: "Racing Sans One", sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
 
 /*Los enlaces heredan el color y no muestran subrayado por defecto. */
@@ -172,9 +172,9 @@ button {
   text-align: center;
 }
 
-.carrousel-section h2{
-    font-weight: 20px;
-    font-family: "Asul", serif;
+.carousel-section h2{
+    font-weight: 400;
+    font-family: "Oswald", sans-serif;
     font-size: 60px;
 }
 
@@ -214,7 +214,7 @@ button {
   right: 0;
   margin: 0;
   padding: 0.8rem;
-  background: var(--Azulpetróleo);
+  background: var(--azul-racing);
   color: #ffffff;
   font-weight: 1000;
   text-align: center;
@@ -278,3 +278,141 @@ font-size: 35px;
 .carousel-dot.active {
   background:rgba(23, 22, 22, 0.2);
 }
+
+/*Footer*/
+
+.footer-PitStopStore {
+  background: var(--blanco-humo);
+  color: var(--Negro);
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: "Oswald", sans-serif;
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+
+.footer-logo img {
+  width: 180px;
+  max-width: 80px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--violet);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: var(--rojo-racing);
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+}
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+
+.social-icons a {
+  color: var(--violet);
+  background: transparent;  /* Para que el fondo sea transparente */
+  border: 1.5px solid var(--violet);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: var(--rojo-racing);
+  color: var(--rojo-racing);
+  background: rgba(255, 107, 60, 0.1);
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--blanco-humo);
+  background: var(--gris-oscuro);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+
+
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+ 
+  }
