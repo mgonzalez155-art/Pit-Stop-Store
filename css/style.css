@@ -37,8 +37,8 @@ html {
 /*Configuración Body y barra de navegación*/
 body {
   min-width: 320px;
-  background-color: #172B4D;
-  color: #F5F5F5;
+  background-color: var(--azul-racing);
+  color: var(--blanco-humo);
   font-family: "Racing Sans One", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -88,7 +88,7 @@ button {
 
 
 .main-nav__link {
-  color: #F5F5F5;
+  color: var(--blanco-humo);
   font-family: "Racing Sans One", sans-serif;
   font-size: 15px;
   font-weight: 600;
@@ -108,7 +108,7 @@ button {
 .menu-toggle {
   width: 42px;
   height: 42px;
-  border: 1px solid #3a3a3a;
+  border: 1px solid #343A40;
   border-radius: 50%;
   background: transparent;
   display: none;
@@ -145,8 +145,8 @@ button {
   z-index: 30;
   min-width: 180px;
   padding: 18px;
-  background: #1a1a1a;
-  border: 1px solid #353535;
+  background: var(--Negro);
+  border: 1px solid var(--gris-oscuro);
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -201,7 +201,7 @@ button {
 
 .carousel-slide img {
   width: 100%;
-  height: 380px;
+  height: 600px;
   object-fit: cover;
   display: block;
 }
@@ -263,11 +263,12 @@ font-size: 35px;
   gap: 8px;
   margin-top: 0.8rem;
 }
+
 .carousel-dot {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #ccc;
+  background: var(--plateado);
   cursor: pointer;
   border: none;
   padding: 0;
@@ -276,7 +277,67 @@ font-size: 35px;
 
 
 .carousel-dot.active {
-  background:rgba(23, 22, 22, 0.2);
+  background:var(--rojo-racing);
+}
+
+/* Sección de productos de la formula 1 */
+section { padding: 4rem 0; }
+
+.section-menuproductos { 
+  text-align: center;
+  max-width: 1800px; 
+  margin-bottom: 0rem;
+  padding: 1rem 2rem;
+}
+.section-menuproductos h2 { 
+  font-size: clamp(1.8rem, 4vw, 2.5rem); 
+  margin-top: 0rem; 
+  margin-bottom: 3px;
+  color: var(--blanco-humo);
+
+
+}
+
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  padding: 0.75rem;
+  margin-bottom: 2.5rem;
+  background: #ffffff;
+  border: 1px solid rgba(0, 55, 96, 0.12);
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(0, 55, 96, 0.06);
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--azul-racing);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover {
+  background: var(--plateado);
+}
+
+
+.category-pill.is-active {
+  background: var(--rojo-racing);
+  color: var(--blanco-humo);
 }
 
 /*Footer*/
@@ -321,7 +382,7 @@ font-size: 35px;
   font-size: 0.85rem;
   letter-spacing: 1px;
   font-weight: 700;
-  color: var(--violet);
+  color: var(--azul-racing);
   margin-bottom: 0.7rem;
   text-transform: uppercase;
 }
@@ -340,7 +401,7 @@ font-size: 35px;
 
 
 .footer-col a {
-  color: var(--text-dark);
+  color: var(--Negro);
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -364,9 +425,9 @@ font-size: 35px;
 
 
 .social-icons a {
-  color: var(--violet);
+  color: var(--azul-racing);
   background: transparent;  /* Para que el fondo sea transparente */
-  border: 1.5px solid var(--violet);
+  border: 1.5px solid var(--azul-racing);
   width: 36px;
   height: 36px;
   border-radius: 8px;
