@@ -39,15 +39,14 @@
 
      <!-- Boton para el carro de compras -->
     <div class="carro-box">
-      <a class="cart-trigger" aria-label="carro-fav">
+      <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carrito">
           <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
           <span class="cart-trigger__count" id="cart-count">0</span>
-
-                 <!-- boton para los favoritos -->
-    <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
+      </button>
+      <!-- boton para los favoritos -->
+      <button class="favoritos" id="favoritos" type="button" aria-label="lista de favoritos">
           <i class="fa-solid fa-heart" aria-hidden="true"></i>
-        </button>
-       </a>
+      </button>
 </div>
 
      <!-- Botón del menú para pantallas pequeñas -->
@@ -126,24 +125,41 @@
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
           <i class="fa-solid fa-flag" aria-hidden="true"></i> Todos
         </button>
-        <button class="category-pill" type="button" data-category="hamburguesas" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="gorras" role="tab" aria-selected="false">
           <i class="fa-brands fa-redhat" aria-hidden="true"></i> Gorras
         </button>
-        <button class="category-pill" type="button" data-category="perros" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="playeras" role="tab" aria-selected="false">
           <i class="fa-solid fa-tshirt" aria-hidden="true"></i> Playeras
         </button>
-        <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
+        <button class="category-pill" type="button" data-category="accesorios" role="tab" aria-selected="false">
           <i class="fa-solid fa-trophy" aria-hidden="true"></i> Accesorios
         </button>
       </div>
 
+      <div class="latona-grid" id="latona-grid"></div>
+    </div>
 </section>
       
 
 
 
 <!-- CARRITO DE COMPRAS-->
-
+<div class="cart-backdrop" id="cart-backdrop" hidden></div>
+<aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Carrito de compras">
+  <div class="cart-header">
+    <h2>Mi carrito</h2>
+    <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">&times;</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span>Total</span>
+      <strong id="cart-total">$0 MXN</strong>
+    </div>
+    <button class="cart-clear" id="cart-clear" type="button">Vaciar carrito</button>
+    <button class="cart-checkout" id="cart-checkout" type="button">Registrar compra</button>
+  </div>
+</aside>
 
 <!-- PROMOCIONES-->
 
